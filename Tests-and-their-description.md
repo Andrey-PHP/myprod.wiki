@@ -14,3 +14,6 @@ This test checks all links on the page https://walabot.com/diy to navigate to th
 ***
 ## Test "Walabot-test-price-Diy" - (file 'Walabot-test-price-Diy.side').
 This test verifies that the prices on the shop page 'store.walabot.com' to the given locale.
+
+***
+## Check site for code validity using the service https://validator.w3.org
