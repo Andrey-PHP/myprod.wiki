@@ -12,4 +12,4 @@ Checks whether the given locale with the page 'checkout'.
 This test checks all links on the page https://walabot.com/diy to navigate to the store page in the specified locale. Also checks the price on the page https://walabot.com/diy for a given locale.
 
 ***
-## 
+## Test "Walabot-test-price-Diy" - (file 'Walabot-test-price-Diy.side').
