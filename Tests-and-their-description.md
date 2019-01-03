@@ -1,1 +1,3 @@
 ## Test "Main-page".
+This test checks the operation of links from the main page to pages /diy, /walabot-home, /makers and takes screenshots of these pages. Screenshots are sent to the Applitools service where they are processed and analyzed. As a result of this test, you can find out whether there are errors on the pages and based on this, you can conclude that this is an error or not.
+(file 'Main-page.side')
