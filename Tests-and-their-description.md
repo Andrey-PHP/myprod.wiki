@@ -19,3 +19,4 @@ This test verifies that the prices on the shop page 'store.walabot.com' to the g
 ## Check site for code validity using the service https://validator.w3.org
 This is a screenshot of the validation result. This needs to be dealt with. Not all errors can and should be corrected, but those that can, must be corrected.
 
+
